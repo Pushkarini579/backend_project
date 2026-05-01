@@ -32,15 +32,7 @@ This project was built to strengthen my understanding of backend development con
 - Server-side logic
 - CRUD operations
 
-## Project Structure
 
-project-folder/
-│── backend/
-│── frontend/
-│── routes/
-│── models/
-│── controllers/
-│── app.js / server.js
 
 ## How to Run
 
